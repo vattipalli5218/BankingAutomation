@@ -1,0 +1,1 @@
+Test the auto executed.
