@@ -33,5 +33,6 @@ public class LoginTest extends BaseTest {
         Assert.assertTrue(
             actualMessage.contains("You logged into a secure area!")
         );
+     // Login test developed in feature branch
     }
 }
